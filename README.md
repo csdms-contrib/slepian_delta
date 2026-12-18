@@ -18,7 +18,7 @@ Mapping Greeenland's mass loss in space and time.
 <a href="http://dx.doi.org/10.1073/pnas.1206785109">doi:10.1073/pnas.1206785109</a>
 
 **To cite the code itself:**<br>
-Persistent DOI of the latest release: [![DOI](https://zenodo.org/badge/6548/csdms-contrib/slepian_delta.svg)](https://zenodo.org/badge/latestdoi/6548/csdms-contrib/slepian_delta)
+Persistent DOI of the latest release: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.592812.svg)](https://doi.org/10.5281/zenodo.592812)
 
 **To cite the application to Greenland:**<br>
 Harig, Christopher and Frederik J. Simons.  
